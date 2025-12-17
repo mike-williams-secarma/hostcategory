@@ -1,0 +1,5 @@
+Local Database source: ;
+define category "whitelisted" approved_co_1.com approved_co_2.com approved_co_3.com end
+define category "file-transfer-ok" rsync.location_1.net end
+define category "ssh-access" ssh.location_1.net end
+define category "not-allowed" bad_url_1.com webmail.bad_url_2.com end
